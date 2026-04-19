@@ -1,6 +1,7 @@
 # ⚙️ Setup Guide
 
 ## 1. Clone Repository
+
 ```bash
 git clone https://github.com/Avinraj01/neuroreel-ai.git
 cd neuroreel-ai
